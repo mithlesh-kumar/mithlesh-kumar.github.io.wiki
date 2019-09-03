@@ -7,3 +7,5 @@
 ### Inheritance
 * `class` gives us simple inheritance with the keyword `extends`. 
 * Classes that inherit from a parent have access to respective parent functions via `super`.
+
+[Try it here](https://mithlesh-kumar.github.io/classes.html)
